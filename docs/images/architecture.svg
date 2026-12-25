@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="HealthForecast AI Next.js and FastAPI Architecture">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/></marker></defs>
+  <rect width="1200" height="220" rx="16" fill="#0B1120" stroke="#1E293B"/>
+  <text x="44" y="38" font-family="-apple-system, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Docker Compose Monorepo Architecture</text>
+
+  <g transform="translate(44, 62)">
+    <rect width="234" height="122" rx="12" fill="#1E293B" stroke="#22D3EE"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#67E8F9">FRONTEND (:3000)</text>
+    <text x="20" y="56" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Next.js 14 + TS</text>
+    <text x="20" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">App Router, Tailwind CSS,</text>
+    <text x="20" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">RBAC AuthContext &amp; UI</text>
+  </g>
+  <line x1="278" y1="123" x2="322" y2="123" stroke="#22D3EE" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(326, 62)">
+    <rect width="254" height="122" rx="12" fill="#1E293B" stroke="#6366F1"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#A5B4FC">API (:8000/api/docs)</text>
+    <text x="20" y="56" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">FastAPI + JWT RBAC</text>
+    <text x="20" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">core/rbac.py · Pydantic ·</text>
+    <text x="20" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">auth, users, patients, risk</text>
+  </g>
+  <line x1="580" y1="123" x2="624" y2="123" stroke="#22D3EE" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(628, 62)">
+    <rect width="244" height="122" rx="12" fill="#1E293B" stroke="#A78BFA"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#C4B5FD">ML SERVICE</text>
+    <text x="20" y="56" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">scikit-learn / XGBoost</text>
+    <text x="20" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">UCI Diabetes 130 loader</text>
+    <text x="20" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">&amp; joblib inference artifact</text>
+  </g>
+  <line x1="872" y1="123" x2="916" y2="123" stroke="#22D3EE" stroke-width="2" marker-end="url(#arr)"/>
+
+  <g transform="translate(920, 62)">
+    <rect width="236" height="122" rx="12" fill="#1E293B" stroke="#10B981"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">DATABASE</text>
+    <text x="20" y="56" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">PostgreSQL</text>
+    <text x="20" y="78" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">SQLAlchemy ORM &amp;</text>
+    <text x="20" y="96" font-family="-apple-system, sans-serif" font-size="11.8" fill="#CBD5E1">Alembic migrations</text>
+  </g>
+</svg>
