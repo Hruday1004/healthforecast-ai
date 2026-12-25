@@ -1,6 +1,25 @@
-# HealthForecast AI
+<div align="center">
 
+<img src="docs/images/hero-banner.svg" alt="HealthForecast AI — Full-Stack Monorepo" width="100%" />
+
+<br/><br/>
+
+![Next.js](https://img.shields.io/badge/Next.js%2014-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3B82F6)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=2DD4BF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![Docker](https://img.shields.io/badge/Docker%20Compose-0F172A?style=for-the-badge&logo=docker&logoColor=38BDF8)
+
+> **Looking for the 3D Infosys Internship Capstone?** View the interactive **Three.js 3D** edition (PatientBodyTwin3D, HospitalWard3D, CohortConstellation3D, NeuralNetwork3D) on [mailech/HealthForecast-AI (hruday-healthforecast)](https://github.com/mailech/HealthForecast-AI/tree/hruday-healthforecast).
+
+</div>
+
+---
 Hospital Readmission Prediction & Patient Risk Intelligence System.
+
+## Architecture
+
+<img src="docs/images/architecture.svg" alt="HealthForecast AI Docker Compose Architecture" width="100%" />
 
 ## Stack
 
